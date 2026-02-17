@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Biodata</title>
+</head>
+<body>
+
+    <h1 align="center">BIODATA</h1>
+    <hr>
+
+    <h2>Personal Information</h2>
+    <p><b>Full Name:</b> Roshan Gaire</p>
+    <p><b>Date of Birth:</b> 2065 Magh 22</p>
+    <p><b>Gender:</b> Male</p>
+    <p><b>Nationality:</b> Nepali</p>
+    <p><b>Marital Status:</b> Single</p>
+
+    <h2>Contact Details</h2>
+    <p><b>Email:</b> roshangaire007@gmail.com</p>
+    <p><b>Phone:</b> 9810732700</p>
+    <p><b>Address:</b> Nisdi-6 Archale, Palpa</p>
+
+    <h2>Educational Qualification</h2>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Percentage</th>
+        </tr>
+        <tr>
+            <td>8th</td>
+            <td>Gorakhnath Secondary School</td>
+            <td>2078</td>
+            <td>82%</td>
+        </tr>
+        <tr>
+            <td>10th</td>
+            <td>Gorakhnath Secondary School</td>
+            <td>2080</td>
+            <td>75%</td>
+        </tr>
+    </table>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Basic Computer Knowledge</li>
+        <li>MS Office</li>
+        <li>HTML</li>
+    </ul>
+
+    <h2>Hobbies</h2>
+    <ul>
+        <li>Reading</li>
+        <li>Playing Volleyball</li>
+        <li>watching anime </li>
+    </ul>
+
+    <h2>Declaration</h2>
+    <p>I hereby declare that the above information is true to the best of my knowledge.</p>
+
+    <p><b>Date:</b> ____________</p>
+    <p><b>Place:</b> ____________</p>
+    <p><b>Signature:</b> ____________</p>
+
+</body>
+</html>
